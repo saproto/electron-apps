@@ -20,7 +20,7 @@ jobs:
     strategy:
       matrix:
         os: [ubuntu-latest, windows-latest]
-        config: [donkey, three-little-pigs, omnomcom]
+        config: [donkey, three-little-pigs, omnomcom, farquaad]
     steps:
       - uses: actions/checkout@v7.0.1
       - name: Setup Node.js

@@ -18,6 +18,9 @@ win:
 
 artifactName: "${productName}-${version}-${os}.${ext}"
 
+appImage:
+  artifactName: "${productName}-${os}.${ext}"
+
 linux:
   target:
     - AppImage

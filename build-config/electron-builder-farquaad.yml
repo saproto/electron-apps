@@ -15,6 +15,7 @@ directories:
 
 win:
   target: nsis
+  icon: resources/omnomcom/omnomcom.ico
 
 artifactName: "${productName}-${version}-${os}.${ext}"
 
@@ -26,6 +27,7 @@ linux:
     - AppImage
     - deb
   category: Utility
+  icon: resources/omnomcom/omnomcom.png
 
 publish:
   - provider: github

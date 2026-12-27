@@ -1,7 +1,7 @@
 {
   "name": "three-little-pigs",
   "desktopName": "com.electron.omnomcom",
-  "version": "v1.10.11",
+  "version": "v1.10.13",
   "main": "main.js",
   "type": "module",
   "author": {
